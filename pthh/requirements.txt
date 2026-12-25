@@ -1,0 +1,12 @@
+flask>=3.0
+opencv-python>=4.8
+numpy>=1.24
+pillow>=9.0
+matplotlib>=3.5
+rapidocr_onnxruntime>=1.3     # Phát hiện dòng (DBNet) & OCR dòng nhanh (PP-OCRv4, offline)
+rapid-latex-ocr>=0.0.9        # Nhận diện công thức hoá học / chỉ số dưới (ONNX, offline)
+requests>=2.31                # Phụ thuộc tải trọng số lần đầu cho rapid-latex-ocr
+transformers>=4.38            # TrOCR nhận diện chữ viết tay (microsoft/trocr-small-handwritten)
+sentencepiece>=0.1.99
+torch>=2.1                    # Backend CPU cho TrOCR / GLM-OCR
+torchvision>=0.16             # Phụ thuộc Glm46VVideoProcessor cho GLM-OCR

@@ -1,0 +1,3 @@
+Các font trong thư mục này lấy từ Google Fonts (https://github.com/google/fonts, thư mục ofl/),
+phát hành theo SIL Open Font License 1.1 — được dùng, sao chép và phân phối tự do kèm phần mềm.
+Toàn văn giấy phép: https://openfontlicense.org
